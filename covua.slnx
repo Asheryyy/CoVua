@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="../form2/form2.csproj" Id="11cf46f9-32b0-49d1-bed6-638c7e9b7baa" />
+  <Project Path="../form3/form3.csproj" Id="ec6c1f08-a670-483a-891b-0132f123aae2" />
+  <Project Path="../form4/form4.csproj" Id="b4b6ed97-b45f-4ce0-9961-7c84bd9b2271" />
+  <Project Path="../form5/form5.csproj" Id="4be634b9-4a2d-47cb-9e8e-d420b1d7aab1" />
+  <Project Path="covua.csproj" Id="f654829b-02a0-49e8-86f6-d15abdc2db02" />
+</Solution>
